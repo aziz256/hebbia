@@ -1,0 +1,117 @@
+# ============================================================
+# Python / FastAPI Backend
+# ============================================================
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+.Python
+build/
+dist/
+*.egg-info/
+*.egg
+MANIFEST
+wheels/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.env/
+
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# SQLite database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Alembic
+# (keep alembic/versions tracked, ignore the env only if needed)
+
+# Celery
+celerybeat-schedule
+celerybeat.pid
+
+# pytest
+.pytest_cache/
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+*.cover
+
+# mypy / pyright
+.mypy_cache/
+.pyright/
+
+# Logs
+*.log
+logs/
+
+# Local storage / uploaded files
+backend/local_storage/
+local_storage/
+
+# ============================================================
+# Next.js / Node.js Frontend
+# ============================================================
+
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Next.js build output
+frontend/.next/
+.next/
+out/
+
+# Production build
+frontend/build/
+build/
+
+# Vercel
+.vercel
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
+
+# Debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ============================================================
+# Docker
+# ============================================================
+# Ignore docker override files with secrets
+docker-compose.override.yml
+
+# ============================================================
+# IDEs & Editors
+# ============================================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ============================================================
+# Misc
+# ============================================================
+*.pdf
+*.docx
+.claude/
